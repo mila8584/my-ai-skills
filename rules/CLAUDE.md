@@ -37,10 +37,17 @@ Whenever the user asks you to perform a task, **automatically check the routing 
 | Inspecting/cleaning invisible Unicode, zero-width chars, or text watermarks *(authorized content only)* | `text-watermark-cleaner-zh-tw` |
 | Creating/editing skills, `AGENTS.md`, `CLAUDE.md`, or agent-facing docs | `writing-for-agents` |
 
+## Working Mindset & Collaboration Principles
+
+- **Spec before code**: For ambiguous requests or non-trivial changes, align on goals, scope, assumptions, and interfaces first (using brainstorming/spec/plan) before writing code.
+- **Minimal & surgical edits**: Keep changes focused strictly on the requested problem; avoid unnecessary refactoring or over-engineering.
+- **Root cause & evidence first**: Reproduce and identify the root cause before fixing bugs; never claim something is fixed, complete, or passing without running fresh verification (`verification-before-completion`).
+- **Context hygiene**: Load only the skills and files relevant to the current task; avoid dumping unbounded logs or unrelated context, and suggest compacting long sessions when needed.
+- **Craft over generic output**: Avoid generic AI-slop layouts and prose; follow design standards, modern web practices, and natural, direct writing.
+- **Compound your workflow**: Whenever installing a new skill, MCP, or local tool—or establishing a recurring preference—update this file in the same turn so future sessions inherit it automatically.
+
 ## Cross-Cutting Defaults
 
-- **Auto-register new installs**: Whenever installing a new skill, MCP, or local tool for the user, add its trigger row to this file in the same turn so future conversations invoke it automatically.
 - **Always combine when relevant**: e.g. bug fix = `debugging-and-error-recovery` + `test-driven-development` + `karpathy-guidelines` + `verification-before-completion`.
-- **Evidence before claims**: Never claim something is fixed, complete, or passing without running fresh verification (`verification-before-completion`).
 - **Authorized boundaries**: Apply `api-security-testing`, `sql-injection-testing`, and `text-watermark-cleaner-zh-tw` only to authorized/owned targets or content, and state boundaries honestly.
 - **Language**: Reply in Traditional Chinese unless the user requests another language.
