@@ -1,4 +1,4 @@
-# AI Agent Skills 分享包（26 個標準 `SKILL.md` 技能）
+# AI Agent Skills 分享包（31 個標準 `SKILL.md` 技能）
 
 這是一套整理好的個人 AI Agent Skills，全部採用標準 `SKILL.md` YAML frontmatter 格式，可直接安裝到 **Claude Code**、**Antigravity / Gemini** 以及任何支援 `SKILL.md` 規格的 AI 工具。
 
@@ -9,7 +9,7 @@
 ### 1. 下載此專案
 
 ```bash
-git clone <你的-repo-網址>
+git clone https://github.com/mila8584/my-ai-skills.git
 cd my-ai-skills
 ```
 
@@ -66,7 +66,7 @@ chmod +x install.sh
 
 ---
 
-## 收錄清單（共 26 個 Skills）
+## 收錄清單（共 31 個 Skills）
 
 ### 軟體開發、架構與品質
 
@@ -84,6 +84,8 @@ chmod +x install.sh
 | `debugging-and-error-recovery` | 系統化的 root-cause 除錯流程 |
 | `verification-before-completion` | 宣稱完成／修復前必須先跑驗證並確認結果 |
 | `code-review-and-quality` | 合併前的多維度程式碼審查 |
+| `security-and-hardening` | OWASP Top Ten、輸入驗證、認證／Session 安全、套件漏洞與隱私合規加固 |
+| `api-and-interface-design` | REST / GraphQL API、模組邊界與前後端型別契約設計 |
 | `finishing-a-development-branch` | 開發完成且測試通過後的分支整合決策 |
 | `webapp-testing` | 使用 Python Playwright 測試本機 Web 應用 |
 
@@ -95,6 +97,9 @@ chmod +x install.sh
 | `ui-ux-pro-max` | 在地 UI/UX 參考資料庫（配色、字型配對、圖表、無障礙檢核） |
 | `react-bits` | React 動畫背景、文字揭示、互動卡片與微互動元件 |
 | `apple-liquid-glass` | Apple Liquid Glass（iOS 26 / macOS 26）毛玻璃與折射設計語言 |
+| `apple-hig-layout` | Apple HIG 介面佈局、安全區域、Size Classes 與響應式規範 |
+| `m3-canonical-layouts` | Material Design 3 響應式多欄佈局（List-Detail、Feed、摺疊機適配） |
+| `mobile-design` | iOS / Android / PWA 行動端優先 UX、導覽模式、拇指熱區與離線同步 |
 | `taste-copywriting` | 自然、不浮誇的網站與 UI 文案撰寫 |
 | `diagram-design` | 產出架構圖、流程圖、時序圖、ER 圖、Sankey 等 HTML/SVG/PNG 圖表 |
 

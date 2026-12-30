@@ -18,6 +18,8 @@ Whenever the user asks you to perform a task, **automatically check the routing 
 | Failing tests, broken builds, runtime bugs, regressions, unexpected errors | `debugging-and-error-recovery` |
 | Before claiming done/fixed/passing, committing, or opening a PR | `verification-before-completion` |
 | Reviewing code, diffs, PRs, or changes before merging | `code-review-and-quality` |
+| Security hardening, OWASP Top Ten, input validation, auth/session safety, `npm audit` / supply-chain triage, privacy compliance | `security-and-hardening` |
+| Designing REST/GraphQL APIs, module boundaries, type contracts, frontend/backend interfaces | `api-and-interface-design` |
 | Implementation finished and tests pass; choosing merge/PR/keep/cleanup | `finishing-a-development-branch` |
 | Testing local web apps with Python Playwright scripts | `webapp-testing` |
 | REST/GraphQL API security assessment *(authorized systems only)* | `api-security-testing` |
@@ -25,6 +27,9 @@ Whenever the user asks you to perform a task, **automatically check the routing 
 | Designing, building, or critiquing websites, landing pages, portfolios, dashboards | `design-taste-frontend` + `ui-ux-pro-max` *(defer art direction & styling conflicts to `design-taste-frontend`)* |
 | React animated backgrounds, text reveals, interactive cards, loaders, micro-interactions | `react-bits` |
 | Apple Liquid Glass / iOS 26 / macOS 26 UI, frosted glass, refraction, SF Pro style | `apple-liquid-glass` |
+| Apple HIG layout, visual hierarchy, safe areas, size classes, adaptive/responsive Apple-platform or Apple-style layouts | `apple-hig-layout` |
+| Material Design 3 (M3) canonical layouts (list-detail, feed, supporting pane), window size classes, multi-pane/foldable adaptive layouts | `m3-canonical-layouts` |
+| Mobile-first iOS/Android app UX, PWA, navigation (tab/stack/drawer), thumb zone, gestures, offline sync, mobile performance/testing | `mobile-design` |
 | Writing or editing website / UI copy (buttons, forms, errors, landing pages) | `taste-copywriting` |
 | Creating architecture, flowchart, sequence, ER, timeline, Sankey, or HTML/SVG/PNG diagrams | `diagram-design` |
 | Rewriting or reviewing English prose for AI tells | `humanizer` |
@@ -34,6 +39,7 @@ Whenever the user asks you to perform a task, **automatically check the routing 
 
 ## Cross-Cutting Defaults
 
+- **Auto-register new installs**: Whenever installing a new skill, MCP, or local tool for the user, add its trigger row to this file in the same turn so future conversations invoke it automatically.
 - **Always combine when relevant**: e.g. bug fix = `debugging-and-error-recovery` + `test-driven-development` + `karpathy-guidelines` + `verification-before-completion`.
 - **Evidence before claims**: Never claim something is fixed, complete, or passing without running fresh verification (`verification-before-completion`).
 - **Authorized boundaries**: Apply `api-security-testing`, `sql-injection-testing`, and `text-watermark-cleaner-zh-tw` only to authorized/owned targets or content, and state boundaries honestly.
